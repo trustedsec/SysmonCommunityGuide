@@ -198,3 +198,13 @@ After baselining, exclude verified signed drivers from trusted vendors (example 
     </EventFiltering>
 </Sysmon>
 ```
+
+Further Reading
+---------------
+
+The following independent community articles provide additional practical context for BYOVD assessments and the privilege required to load vulnerable drivers:
+
+* [RTCore64.sys BYOVD: CVE-2019-16098, EDR bypass and defense](https://en.hackita.it/articoli/rtcore64-sys-byovd/) — a focused case study of a vulnerable signed driver, with driver-load telemetry, hash-based detection, and defensive controls such as the Microsoft vulnerable driver blocklist, HVCI, and ASR.
+* [SeLoadDriverPrivilege: Kernel Ring-0 with BYOVD in 3 Steps](https://en.hackita.it/articoli/seloaddriverprivilege/) — practical background on the privilege precondition for driver loading and its implications for post-exploitation risk.
+
+These are independent community resources for further reading; their inclusion does not imply review, endorsement, or affiliation by TrustedSec.
